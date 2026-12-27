@@ -56,3 +56,6 @@ streamlit run app.py
       * **Correct:** Saves reasoning to `CorrectKB`.
       * **Incorrect:** Performs Chain-of-Thought reflection and saves to `ChainKB`.
   
+## :pencil2: Errata
+
+- **Table 2 (Experiment 6)**: The reported mean accuracy of **82.3%** resulted from double rounding in Excel. Directly averaging the displayed values gives **82.2%** ((85.8% + 78.6%) ÷ 2). This 0.1 percentage point difference does not affect the experimental rankings or the paper’s conclusions.
